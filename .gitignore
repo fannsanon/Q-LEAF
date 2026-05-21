@@ -1,0 +1,117 @@
+# ============================================
+# Q-LEAF .gitignore
+# ============================================
+
+# Build outputs
+build/
+cmake-build-*/
+CMakeFiles/
+CMakeCache.txt
+cmake_install.cmake
+Makefile
+*.o
+*.a
+*.so
+*.dylib
+
+# Executables (keep in build/bin/)
+bin/
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.pyo
+.Python
+*.egg-info/
+.eggs/
+*.egg
+.pytest_cache/
+.mypy_cache/
+
+# Virtual environments
+venv/
+env/
+.env
+.env.*
+!.env.example
+
+# Generated outputs
+NSG_subgraph_output/
+output/
+outputs/
+results/*
+!results/.gitkeep
+logs/
+tmp/
+temp/
+
+# Large data files (download separately)
+data/*
+!data/.gitkeep
+*.fvecs
+*.ivecs
+*.bvecs
+*.bin
+*.npy
+*.npz
+*.hdf5
+*.h5
+*.parquet
+
+# IDE and editors
+.vscode/
+.idea/
+.agents/
+.codex/
+*.swp
+*.swo
+*~
+.project
+.cproject
+.settings/
+*.sublime-*
+
+# OS files
+.DS_Store
+.DS_Store?
+._*
+Thumbs.db
+.ipynb_checkpoints/
+
+# Logs and temporary files
+*.log
+*.tmp
+*.temp
+*.bak
+*.orig
+*.rej
+core
+core.*
+
+# Credentials and local-only configuration
+*.pem
+*.key
+*.p12
+*.pfx
+credentials.json
+*credentials*.json
+*token*.json
+
+# Config files with local paths (if any)
+config/local_*.yaml
+config/*.local.yaml
+
+# Third-party libraries (build separately)
+third_party/
+
+# Documentation build
+docs/_build/
+docs/html/
+
+# Profiling and debugging
+*.prof
+*.out
+callgrind.*
+cachegrind.*
+perf.data*
